@@ -3,3 +3,5 @@ xcuserdata
 *.xccheckout
 *.xcuserstate
 Carthage
+config.bat
+node_modules
